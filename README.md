@@ -9,28 +9,28 @@ Projekt v rámci predmetu «Heuristické optimalizačné procesy» (TUKE).
 
 ```text
 hop-assignment1/
-├── algorithms/                  # [Účastník 1] Implementácia algoritmov
+├── algorithms/                  # [Roman Derkach] Implementácia algoritmov
 │   ├── __init__.py
 │   ├── base.py                  # Základná trieda Algorithm a dátová trieda OptimizationResult
 │   ├── ga.py                    # Genetický algoritmus (Real-coded GA)
 │   ├── pso.py                   # Optimalizácia rojom častíc (PSO)
 │   └── de.py                    # Diferenciálna evolúcia (DE/rand/1/bin)
 │
-├── problems/                    # [Účastník 2] Testovacie optimalizačné úlohy
+├── problems/                    # [Roman Didyk] Testovacie optimalizačné úlohy
 │   ├── __init__.py
 │   ├── base.py                  # Základná trieda Problem (minimalizačný kontrakt)
 │   ├── sphere_problem.py        # Unimodálna funkcia Sphere
 │   └── rastrigin_problem.py     # Multimodálna funkcia Rastrigin
 │
-├── experiments/                 # [Účastník 3] Experimenty a vizualizácia
+├── experiments/                 # [Maksym Tropnikov] Experimenty a vizualizácia
 │   ├── __init__.py              # Export funkcií bežca a vizualizácie
 │   ├── runner.py                # Spúšťanie série experimentov (N >= 30) a výpočet metrík
 │   └── plots.py                 # Tvorba konvergenčných grafov (mean ± std) a boxplotov
 │
-├── tests/                       # [Účastník 3] Automatizované testy
+├── tests/                       # [Maksym Tropnikov] Automatizované testy
 │   └── test_runner.py           # Smoke testy, kontrola schémy, reprodukovateľnosti a rýchlosti
 │
-├── results/                     # [Účastník 3] Priečinok pre vygenerované reporty a grafy
+├── results/                     # [Maksym Tropnikov] Priečinok pre vygenerované reporty a grafy
 │   ├── summary_table.csv        # Súhrnná tabuľka vo formáte CSV
 │   ├── summary_table.md         # Súhrnná tabuľka vo formáte Markdown
 │   ├── convergence_Sphere.png   # Graf konvergencie (Sphere)
@@ -38,7 +38,7 @@ hop-assignment1/
 │   ├── boxplot_Sphere.png       # Boxplot finálnej hodnoty fitnes (Sphere)
 │   └── boxplot_Rastrigin.png    # Boxplot finálnej hodnoty fitnes (Rastrigin)
 │
-├── main.py                      # [Účastník 3] Hlavný vstupný bod pre reprodukciu experimentov
+├── main.py                      # [Maksym Tropnikov] Hlavný vstupný bod pre reprodukciu experimentov
 ├── requirements.txt             # Závislosti projektu (numpy, pandas, matplotlib, pytest)
 ├── AGENTS.md                    # Pokyny a pravidlá vývoja (pre Účastníka 3)
 ├── .gitignore                   # Ignorované dočasné súbory
