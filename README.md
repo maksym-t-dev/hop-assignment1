@@ -40,7 +40,6 @@ hop-assignment1/
 │
 ├── main.py                         # [Maksym Tropnikov] Hlavný vstupný bod pre reprodukciu experimentov
 ├── requirements.txt                # Závislosti projektu (numpy, pandas, matplotlib, pytest)
-├── AGENTS.md                       # Pokyny a pravidlá vývoja (pre Účastníka 3)
 ├── .gitignore                      # Ignorované dočasné súbory
 └── README.md                       # Dokumentácia projektu, výsledky a rozdelenie rolí
 ```
@@ -49,9 +48,9 @@ hop-assignment1/
 
 ## Úlohy členov tímu
 
-- **Účastník 1 (Algoritmy):** Zodpovedá za modul `algorithms/` — implementácia populačných algoritmov (`GeneticAlgorithm`, `ParticleSwarmOptimization`, `DifferentialEvolution`), ktoré dedia zo základnej triedy `Algorithm`.
-- **Účastník 2 (Testovacie úlohy):** Zodpovedá za modul `problems/` — implementácia testovacích úloh (`SphereProblem`, `RastriginProblem`), ktoré dedia zo základnej triedy `Problem`.
-- **Účastník 3 (Experimenty a analytika):** Zodpovedá za moduly `experiments/`, `tests/test_runner.py`, `main.py` a ukladanie reportov/grafov do `results/` — realizácia série deterministických behov ($N \ge 30$), výpočet štatistických metrík (`Best`, `Worst`, `Mean`, `Std`, `Median`), vizualizácia konvergencie a spracovanie dokumentácie.
+- **Roman Derkach (Algoritmy):** Zodpovedá za modul `algorithms/` — implementácia populačných algoritmov (`GeneticAlgorithm`, `ParticleSwarmOptimization`, `DifferentialEvolution`), ktoré dedia zo základnej triedy `Algorithm`.
+- **Roman Didyk (Testovacie úlohy):** Zodpovedá za modul `problems/` — implementácia testovacích úloh (`SphereProblem`, `RastriginProblem`), ktoré dedia zo základnej triedy `Problem`.
+- **Maksym Tropnikov (Experimenty a analytika):** Zodpovedá za moduly `experiments/`, `tests/test_runner.py`, `main.py` a ukladanie reportov/grafov do `results/` — realizácia série deterministických behov ($N \ge 30$), výpočet štatistických metrík (`Best`, `Worst`, `Mean`, `Std`, `Median`), vizualizácia konvergencie a spracovanie dokumentácie.
 
 ---
 
