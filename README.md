@@ -9,40 +9,40 @@ Projekt v rámci predmetu «Heuristické optimalizačné procesy» (TUKE).
 
 ```text
 hop-assignment1/
-├── algorithms/                  # [Roman Derkach] Implementácia algoritmov
+├── algorithms/                     # [Roman Derkach] Implementácia algoritmov
 │   ├── __init__.py
-│   ├── base.py                  # Základná trieda Algorithm a dátová trieda OptimizationResult
-│   ├── ga.py                    # Genetický algoritmus (Real-coded GA)
-│   ├── pso.py                   # Optimalizácia rojom častíc (PSO)
-│   └── de.py                    # Diferenciálna evolúcia (DE/rand/1/bin)
+│   ├── base.py                     # Základná trieda Algorithm a dátová trieda OptimizationResult
+│   ├── ga.py                       # Genetický algoritmus (Real-coded GA)
+│   ├── pso.py                      # Optimalizácia rojom častíc (PSO)
+│   └── de.py                       # Diferenciálna evolúcia (DE/rand/1/bin)
 │
-├── problems/                    # [Roman Didyk] Testovacie optimalizačné úlohy
+├── problems/                       # [Roman Didyk] Testovacie optimalizačné úlohy
 │   ├── __init__.py
-│   ├── base.py                  # Základná trieda Problem (minimalizačný kontrakt)
-│   ├── sphere_problem.py        # Unimodálna funkcia Sphere
-│   └── rastrigin_problem.py     # Multimodálna funkcia Rastrigin
+│   ├── base.py                     # Základná trieda Problem (minimalizačný kontrakt)
+│   ├── sphere_problem.py           # Unimodálna funkcia Sphere
+│   └── rastrigin_problem.py        # Multimodálna funkcia Rastrigin
 │
-├── experiments/                 # [Maksym Tropnikov] Experimenty a vizualizácia
-│   ├── __init__.py              # Export funkcií bežca a vizualizácie
-│   ├── runner.py                # Spúšťanie série experimentov (N >= 30) a výpočet metrík
-│   └── plots.py                 # Tvorba konvergenčných grafov (mean ± std) a boxplotov
+├── experiments/                    # [Maksym Tropnikov] Experimenty a vizualizácia
+│   ├── __init__.py                 # Export funkcií bežca a vizualizácie
+│   ├── runner.py                   # Spúšťanie série experimentov (N >= 30) a výpočet metrík
+│   └── plots.py                    # Tvorba konvergenčných grafov (mean ± std) a boxplotov
 │
-├── tests/                       # [Maksym Tropnikov] Automatizované testy
-│   └── test_runner.py           # Smoke testy, kontrola schémy, reprodukovateľnosti a rýchlosti
+├── tests/                          # [Maksym Tropnikov] Automatizované testy
+│   └── test_runner.py              # Smoke testy, kontrola schémy, reprodukovateľnosti a rýchlosti
 │
-├── results/                     # [Maksym Tropnikov] Priečinok pre vygenerované reporty a grafy
-│   ├── summary_table.csv        # Súhrnná tabuľka vo formáte CSV
-│   ├── summary_table.md         # Súhrnná tabuľka vo formáte Markdown
-│   ├── convergence_Sphere.png   # Graf konvergencie (Sphere)
-│   ├── convergence_Rastrigin.png# Graf konvergencie (Rastrigin)
-│   ├── boxplot_Sphere.png       # Boxplot finálnej hodnoty fitnes (Sphere)
-│   └── boxplot_Rastrigin.png    # Boxplot finálnej hodnoty fitnes (Rastrigin)
+├── results/                        # [Maksym Tropnikov] Priečinok pre vygenerované reporty a grafy
+│   ├── summary_table.csv           # Súhrnná tabuľka vo formáte CSV
+│   ├── summary_table.md            # Súhrnná tabuľka vo formáte Markdown
+│   ├── convergence_Sphere.png      # Graf konvergencie (Sphere)
+│   ├── convergence_Rastrigin.png   # Graf konvergencie (Rastrigin)
+│   ├── boxplot_Sphere.png          # Boxplot finálnej hodnoty fitnes (Sphere)
+│   └── boxplot_Rastrigin.png       # Boxplot finálnej hodnoty fitnes (Rastrigin)
 │
-├── main.py                      # [Maksym Tropnikov] Hlavný vstupný bod pre reprodukciu experimentov
-├── requirements.txt             # Závislosti projektu (numpy, pandas, matplotlib, pytest)
-├── AGENTS.md                    # Pokyny a pravidlá vývoja (pre Účastníka 3)
-├── .gitignore                   # Ignorované dočasné súbory
-└── README.md                    # Dokumentácia projektu, výsledky a rozdelenie rolí
+├── main.py                         # [Maksym Tropnikov] Hlavný vstupný bod pre reprodukciu experimentov
+├── requirements.txt                # Závislosti projektu (numpy, pandas, matplotlib, pytest)
+├── AGENTS.md                       # Pokyny a pravidlá vývoja (pre Účastníka 3)
+├── .gitignore                      # Ignorované dočasné súbory
+└── README.md                       # Dokumentácia projektu, výsledky a rozdelenie rolí
 ```
 
 ---
